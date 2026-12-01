@@ -1,4 +1,4 @@
-# Kalvin's Material UI
+# Obulou Material UI
 
 This is my single source of truth for every UI I build. Paste it into any AI coding prompt, or keep it in the project root. If the AI wants to do something different from this file, this file wins.
 
