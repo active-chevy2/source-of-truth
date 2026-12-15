@@ -7,7 +7,7 @@
 ## 1. Core Philosophy
 When generating or modifying web applications, **hardcoding application identity, branding, configuration, or magic values across multiple files is strictly prohibited.** 
 
-An application must be built around a **Single Source of Truth (SSOT)**. If a human user decides to rename the app, change its primary theme color, or update its API endpoints, they must only have to edit **one configuration file**, and the entire application (HTML `<title>`, headers, footers, metadata, PWA manifests, and UI components) must update automatically.
+An application must be built around a **Single Source of Truth (SSOT)**. If a human user decides to rename the app, change its primary theme color, or update its API endpoints, they must only have to edit **one configuration file**, and the entire application (HTML `<title>`, headers, footers, metadata, and UI components) must update automatically.
 
 ---
 
@@ -29,6 +29,7 @@ export const APP_CONFIG = {
   shortTitle: "Nexus", // Only used if UI space is strictly constrained (e.g., mobile icon)
   tagline: "Next-generation workflow orchestration",
   version: "1.0.0",
+  url: "https://projectnexus.example.com",
   
   // Universal Branding & Defaults
   author: "Creator Name",
@@ -73,6 +74,7 @@ Before outputting any code or concluding a generation step, verify the following
 - [ ] **HTML Cleanliness:** Are `<title>`, `<meta name="description">`, and `<h1>` brand headers dynamically fed from the central config rather than hardcoded?
 - [ ] **Decoupled Logic:** Is business logic separated from UI rendering?
 - [ ] **Config-First Scaffolding:** Was the central configuration file created *first* before building out the UI components?
+- [ ] **Companion Declarations:** Follow `open-graph-preview-declaration.md` (if present) for social preview cards and link embeds.
 
 ---
 
